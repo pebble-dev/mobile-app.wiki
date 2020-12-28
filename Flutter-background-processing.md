@@ -3,7 +3,7 @@ Since most of the watch logic is being executed in the background when the app i
 How background works:
 
 1. When user opens app normally, `BackgroundSetupControl().setupBackground` is called. This sends method reference of the `main_background` to the native side via Flutter. Native saves that reference.
-2. When background service of the app starts by the native side, separate flutter instance is created and previously-saved reference to the [main_background](https://github.com/pebble-dev/mobile-app/blob/master/lib/background/main_background.dart) is executed.
+2. When native background service of the app is started, separate flutter instance is created and previously-saved reference to the [main_background](https://github.com/pebble-dev/mobile-app/blob/master/lib/background/main_background.dart) is executed.
 3. `main_background` registers all needed pigeon callbacks
 4. Whenever some event that needs processing occurs (for example when user changes his/hers calendar and needs sync), native sends pigeon to the background Flutter instance.
 
