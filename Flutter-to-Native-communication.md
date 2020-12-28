@@ -17,4 +17,4 @@ It is recommended that you create a wrapper class that transforms pigeons into n
 
 # Android side
 
-TODO
+See [Android side#Communicating with Flutter](https://github.com/pebble-dev/mobile-app/wiki/Android-side)
