@@ -32,7 +32,7 @@ To create new bridge:
 
 ## Asynchronous calls
 
-All pigeon callbacks are being synchronously executed on the main thread. Pigeon does not support asynchronous calls yet on native. If you want to make asynchronous pigeon callback, you have to look up the raw name of the Pigeon method in the generated `Pigeons.java` and then use `BinaryMessenger.registerAsyncPigeonCallback` to register your callback instead of `bridgeLifecycleController.setupControl`. Look up existing usages of this method for example
+All pigeon callbacks are being synchronously executed on the main thread. Pigeon does not support asynchronous calls yet on native. If you want to make asynchronous pigeon callback, you have to look up the raw name of the Pigeon method in the generated `Pigeons.java` and then use `BinaryMessenger.registerAsyncPigeonCallback` to register your callback instead of `bridgeLifecycleController.setupControl`. Look up existing usages of this method for examples.
 
 # Handlers
 
