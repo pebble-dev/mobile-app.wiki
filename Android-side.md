@@ -25,6 +25,9 @@ Bridge classes are located in the [bridges](https://github.com/pebble-dev/mobile
 To create new bridge:
 
 1. Create new class in the respective subfolder of the `bridges` package. Class must implement `FlutterBridge` package.
-2. Add bridge to its respective module (see above list for name of the module for each bridge type). See how other bridges are added into that module code for example.
+2. Add bridge to its respective module (see above list for name of the module for each bridge type). See existing module code for example.
 3. If your bridge needs Flutter -> Native callbacks, implement flutter interface, inject `BridgeLifecycleController` and then set it up with `bridgeLifecycleController.setupControl(Pigeons.MyInterface::setup, this)`. Use this instead of directly calling `MyInterface.setup` to ensure flutter interface will be automatically unregistered when bridge is disposed.
 4. Write your bridge code ;)
+
+# Handlers
+
