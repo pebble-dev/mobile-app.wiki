@@ -11,4 +11,4 @@ Notes:
 
 * Background instance is completely isolated from the UI flutter instance. No variables or object instances are shared.
 * To send messages from UI to background isolate, UI must send a pigeon to the native which then proxies the message back to the background isolate
-* Due to [SQLite's spotty support for multiple isolates](https://github.com/tekartik/sqflite/blob/2474ee295f101808a55a93e6a3e2d42d46cb9366/sqflite/doc/usage_recommendations.md#isolates), database is **read-only** from the UI isolate. If UI needs to change the database it needs to send a message to it through above mentioned process.
+* Due to [SQLite's spotty support for multiple isolates](https://github.com/tekartik/sqflite/blob/2474ee295f101808a55a93e6a3e2d42d46cb9366/sqflite/doc/usage_recommendations.md#isolates), database is **read-only** from the UI isolate. If UI needs to change the database it needs to send a message to the background isolate through above mentioned process and then background isolate updates the DB accordingly.
