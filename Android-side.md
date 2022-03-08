@@ -6,7 +6,7 @@
 
 # Communicating with Flutter
 
-Android app uses a bunch of FlutterBridge classes to implement pigeon communication([see Flutter to Native for more on Pigeon](https://github.com/pebble-dev/mobile-app/wiki/Flutter-to-Native-communication).
+Android app uses a bunch of FlutterBridge classes to implement pigeon communication ([see Flutter to Native for more on Pigeon](https://github.com/pebble-dev/mobile-app/wiki/Flutter-to-Native-communication)).
 
 Bridge classes are located in the [bridges](https://github.com/pebble-dev/mobile-app/tree/master/android/app/src/main/kotlin/io/rebble/cobble/bridges) package and are split into three categories:
 
